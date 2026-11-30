@@ -1,4 +1,4 @@
-const ACTION = Object.freeze({ INCREMENT: 1, DECREMENT: 2, RESET: 3, ADD_FOUR: 4, DOUBLE: 5 });
+const ACTION = Object.freeze({ INCREMENT: 1, DECREMENT: 2, RESET: 3, ADD_FOUR: 4, DOUBLE: 5, ADD_FIVE: 6 });
 var c = 0
 var cc = 0 // cc counts every dispatched action, shown as clicks in the title
 
@@ -29,6 +29,10 @@ function dispatch(x){
     case ACTION.ADD_FOUR:
       console.log("dispatch: ACTION.ADD_FOUR")
       c = c + 4
+      break;
+    case ACTION.ADD_FIVE:
+      console.log("dispatch: ACTION.ADD_FIVE")
+      c = c + 5
       break;
     case ACTION.DOUBLE:
       console.log("dispatch: ACTION.DOUBLE")
