@@ -28,7 +28,7 @@ function dispatch(x){
       break;
     case ACTION.ADD_FOUR:
       console.log("dispatch: ACTION.ADD_FOUR")
-      c = c + 4
+      c = c + 5
       break;
     case ACTION.DOUBLE:
       console.log("dispatch: ACTION.DOUBLE")
@@ -41,10 +41,10 @@ function dispatch(x){
 
   cc++
   console.log("dispatch: cc incremented to", cc)
-  render()
+  paint()
 }
 
-function render(){
+function paint(){
   document.getElementById("d").innerHTML = c
   if(c > 10){
     document.getElementById("d").style.color = "red"
